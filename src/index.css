@@ -35,14 +35,6 @@ h1, h2, h3, h4, h5, h6 {
     @apply px-4 md:px-6 lg:px-8 py-16 md:py-20 lg:py-24;
   }
 
-  .btn-primary {
-    @apply px-6 md:px-8 py-3 md:py-4 bg-coffee-brown text-white rounded-lg font-medium transition-all duration-300 hover:shadow-lg hover:scale-105 inline-block;
-  }
-
-  .btn-secondary {
-    @apply px-6 md:px-8 py-3 md:py-4 border-2 border-coffee-brown text-coffee-brown rounded-lg font-medium transition-all duration-300 hover:bg-coffee-brown hover:text-white;
-  }
-
   .card-shadow {
     @apply shadow-lg hover:shadow-2xl transition-all duration-300;
   }

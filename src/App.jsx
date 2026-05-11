@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { ChefHat, Clock, Leaf, DollarSign, MapPin, Phone, Mail, Instagram, MessageCircle, Star } from 'lucide-react'
+import { ChefHat, Clock, Leaf, DollarSign, MapPin, Phone, Mail, Share2, MessageCircle, Star } from 'lucide-react'
 import './App.css'
 
 const App = () => {
@@ -48,7 +48,7 @@ const App = () => {
             <p className="text-gray-600 text-lg mb-10 max-w-2xl mx-auto leading-relaxed">
               Nikmati cita rasa autentik dengan bahan-bahan pilihan berkualitas tinggi. Setiap hidangan kami dibuat dengan cinta dan perhatian terhadap detail untuk memberikan pengalaman kuliner yang tak terlupakan.
             </p>
-            <button className="btn-primary">
+            <button className="px-6 md:px-8 py-3 md:py-4 bg-coffee-brown text-white rounded-lg font-medium transition-all duration-300 hover:shadow-lg hover:scale-105 inline-block">
               Lihat Menu
             </button>
           </div>
@@ -100,7 +100,7 @@ const App = () => {
               <p className="text-gray-700 text-lg mb-8 leading-relaxed">
                 Dengan sentuhan premium dan perhatian terhadap detail, kami menghadirkan comfort food yang tidak hanya lezat tetapi juga memberikan nilai dan kepuasan maksimal.
               </p>
-              <button className="btn-secondary">
+              <button className="px-6 md:px-8 py-3 md:py-4 border-2 border-coffee-brown text-coffee-brown rounded-lg font-medium transition-all duration-300 hover:bg-coffee-brown hover:text-white">
                 Pelajari Lebih Lanjut
               </button>
             </div>
@@ -286,13 +286,13 @@ const App = () => {
               </div>
               
               <div className="grid grid-cols-2 gap-4">
-                <button className="fade-in-element flex items-center justify-center gap-2 btn-primary bg-green-500 hover:bg-green-600 text-white">
+                <button className="fade-in-element flex items-center justify-center gap-2 px-6 md:px-8 py-3 md:py-4 bg-green-500 hover:bg-green-600 text-white rounded-lg font-medium transition-all duration-300 hover:shadow-lg">
                   <MessageCircle className="w-5 h-5" />
                   WhatsApp
                 </button>
-                <button className="fade-in-element flex items-center justify-center gap-2 btn-primary bg-pink-500 hover:bg-pink-600 text-white">
-                  <Instagram className="w-5 h-5" />
-                  Instagram
+                <button className="fade-in-element flex items-center justify-center gap-2 px-6 md:px-8 py-3 md:py-4 bg-pink-500 hover:bg-pink-600 text-white rounded-lg font-medium transition-all duration-300 hover:shadow-lg">
+                  <Share2 className="w-5 h-5" />
+                  Share
                 </button>
               </div>
             </div>
@@ -324,7 +324,7 @@ const App = () => {
             <div>
               <h4 className="font-poppins font-bold mb-4">Follow Us</h4>
               <div className="flex gap-4">
-                <Instagram className="w-6 h-6 cursor-pointer hover:text-cream transition" />
+                <Share2 className="w-6 h-6 cursor-pointer hover:text-cream transition" />
                 <MessageCircle className="w-6 h-6 cursor-pointer hover:text-cream transition" />
                 <Mail className="w-6 h-6 cursor-pointer hover:text-cream transition" />
               </div>
